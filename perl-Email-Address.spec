@@ -3,10 +3,10 @@
 Summary:	RFC 2822 Address Parsing and Creation
 Name:		perl-%{modname}
 Version:	1.913
-Release:	2
+Release:	3
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Email-Address
 Source0:	http://www.cpan.org/modules/by-module/Email/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
